@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="PeekRank P">
+  <!-- The P alone with a REAL die-cut counter (evenodd hole shows whatever is behind it), for placing on any surface.
+       Same geometry as logo.svg: P path M28 22H74V58H46V78H28Z, counter circle (60,40) r9. -->
+  <path fill="#171512" fill-rule="evenodd" d="M28 22H74V58H46V78H28Z M51 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z"/>
+</svg>
