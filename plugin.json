@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peekrank",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility for your agent: Google rankings and what moved, keyword research, competitor gaps, site audits, and whether ChatGPT, Gemini and Perplexity name your brand.",
+  "author": {
+    "name": "PeekRank",
+    "email": "info@peekrank.io",
+    "url": "https://peekrank.io"
+  },
+  "homepage": "https://docs.peekrank.io/ai/connect/",
+  "repository": "https://github.com/peekrank/peekrank-mcp",
+  "license": "MIT",
+  "keywords": ["peekrank", "seo", "rank tracking", "keyword research", "backlinks", "site audit", "ai visibility", "geo", "aeo", "chatgpt", "perplexity"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "peekrank": {
+      "type": "http",
+      "url": "https://app.peekrank.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "peekrank",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility in Gemini CLI: Google rankings and what moved, keyword research, competitor gaps, site audits, and whether AI assistants name your brand.",
+  "mcpServers": {
+    "peekrank": {
+      "httpUrl": "https://app.peekrank.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -16,8 +16,9 @@ brand. It answers from your own [PeekRank](https://peekrank.io) data, and can ru
 - **Price:** free to start, with $1 of data every month and no card. After that you pay only for the data you use, from
   a prepaid balance. Read-only tools are always free. [Pricing](https://peekrank.io/pricing/)
 
-This repository holds no application code. It is the public home of PeekRank's MCP server listing: `server.json` (the
-registry entry), the icon and the setup below. The service itself runs at app.peekrank.io.
+This repository holds no application code. It is the public home of PeekRank's MCP server: `server.json` (the registry
+entry), the setup below, and the same package for several agents (a Claude Code plugin, a Gemini CLI extension, a Kiro
+power, a Cursor plugin and an Antigravity plugin). The service itself runs at app.peekrank.io.
 
 ## Connect
 
@@ -76,6 +77,31 @@ registration and client ID metadata documents), so the client opens the sign-in 
 workspace owner can create an API key instead.
 
 Step-by-step guide for every client: [docs.peekrank.io/ai/connect](https://docs.peekrank.io/ai/connect/)
+
+## Plugins and extensions
+
+The same folder is a plugin for several agents. Each one adds the remote server above and four skills that teach the
+agent how to use it well:
+
+| Skill | What it does |
+|---|---|
+| `seo-weekly-review` | How your Google rankings moved, why, and what to do next (free tools only) |
+| `keyword-research` | Keyword ideas with volume, difficulty and intent in your country, and a shortlist to track |
+| `ai-visibility-check` | Whether ChatGPT, Gemini, Google AI Mode and Perplexity name your brand, and which sites they cite |
+| `competitor-gap` | Keywords and backlinks your competitors have and you don't |
+
+- **Claude Code:** `/plugin marketplace add peekrank/peekrank-mcp`, then `/plugin install peekrank@peekrank`
+- **Gemini CLI:** `gemini extensions install https://github.com/peekrank/peekrank-mcp`
+- **Kiro:** Powers panel → **Add Custom Power** → **Import power from GitHub** → `https://github.com/peekrank/peekrank-mcp`
+- **Cursor:** from the Cursor Marketplace once it is listed there; until then, the MCP setup above
+- **Antigravity:** `agy plugin install https://github.com/peekrank/peekrank-mcp`
+
+What the package contains and does: manifests (`.claude-plugin/`, `.cursor-plugin/`, `.antigravity-plugin/`,
+`plugin.json`, `gemini-extension.json`), MCP settings that point at `https://app.peekrank.io/mcp` (`.mcp.json`,
+`mcp.json`, `mcp_config.json`), the skills in `skills/`, short instructions for the agent (`GEMINI.md`,
+`dev.kiro/INSTRUCTIONS.md`) and the logo. It runs no local code, installs no packages, and sends nothing anywhere except
+the agent's own calls to PeekRank's server, after you sign in. Tools that fetch fresh data are paid from your PeekRank
+balance, and the skills tell the agent to say the cost and ask you before running one.
 
 ## Try asking
 

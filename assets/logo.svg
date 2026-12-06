@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="PeekRank">
+  <rect x="10" y="10" width="100" height="100" rx="22" fill="#F5C400"/>
+  <g transform="translate(12 12)">
+    <path d="M28 22H74V58H46V78H28Z" fill="#171512"/>
+    <circle cx="60" cy="40" r="9" fill="#F5C400"/>
+  </g>
+</svg>

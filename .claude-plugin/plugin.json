@@ -1,0 +1,23 @@
+{
+  "name": "peekrank",
+  "displayName": "PeekRank",
+  "version": "1.0.0",
+  "description": "SEO and AI visibility in Claude: connects PeekRank's remote server and adds skills for weekly ranking reviews, keyword research, competitor gaps and AI visibility checks.",
+  "author": {
+    "name": "PeekRank",
+    "email": "info@peekrank.io",
+    "url": "https://peekrank.io"
+  },
+  "homepage": "https://docs.peekrank.io/ai/connect/",
+  "repository": "https://github.com/peekrank/peekrank-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "rank-tracking", "keyword-research", "backlinks", "site-audit", "ai-visibility", "geo"],
+  "icon": "./assets/logo.svg",
+  "documentationUrl": "https://docs.peekrank.io/ai/connect/",
+  "supportUrl": "https://github.com/peekrank/peekrank-mcp/issues",
+  "privacyPolicyUrl": "https://peekrank.io/privacy/",
+  "termsOfServiceUrl": "https://app.peekrank.io/terms",
+  "network": {
+    "hosts": ["app.peekrank.io"]
+  }
+}

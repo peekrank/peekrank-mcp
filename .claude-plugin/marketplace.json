@@ -1,0 +1,16 @@
+{
+  "name": "peekrank",
+  "description": "PeekRank for Claude Code: SEO and AI visibility.",
+  "owner": {
+    "name": "PeekRank",
+    "email": "info@peekrank.io",
+    "url": "https://peekrank.io"
+  },
+  "plugins": [
+    {
+      "name": "peekrank",
+      "source": "./",
+      "description": "PeekRank's remote server plus skills for ranking reviews, keyword research, competitor gaps and AI visibility checks."
+    }
+  ]
+}
