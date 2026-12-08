@@ -11,13 +11,18 @@
   "homepage": "https://docs.peekrank.io/ai/connect/",
   "repository": "https://github.com/peekrank/peekrank-mcp",
   "license": "MIT",
-  "keywords": ["seo", "rank-tracking", "keyword-research", "backlinks", "site-audit", "ai-visibility", "geo"],
+  "keywords": [
+    "seo",
+    "rank-tracking",
+    "keyword-research",
+    "backlinks",
+    "site-audit",
+    "ai-visibility",
+    "geo"
+  ],
   "icon": "./assets/logo.svg",
   "documentationUrl": "https://docs.peekrank.io/ai/connect/",
   "supportUrl": "https://github.com/peekrank/peekrank-mcp/issues",
   "privacyPolicyUrl": "https://peekrank.io/privacy/",
-  "termsOfServiceUrl": "https://app.peekrank.io/terms",
-  "network": {
-    "hosts": ["app.peekrank.io"]
-  }
+  "termsOfServiceUrl": "https://app.peekrank.io/terms"
 }
