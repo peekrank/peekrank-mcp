@@ -99,7 +99,7 @@ agent how to use it well:
 What the package contains and does: manifests (`.claude-plugin/`, `.cursor-plugin/`, `.antigravity-plugin/`,
 `plugin.json`, `gemini-extension.json`), MCP settings that point at `https://app.peekrank.io/mcp` (`.mcp.json`,
 `mcp.json`, `mcp_config.json`), the skills in `skills/`, short instructions for the agent (`GEMINI.md`,
-`dev.kiro/INSTRUCTIONS.md`) and the logo. It runs no local code, installs no packages, and sends nothing anywhere except
+`dev.kiro/INSTRUCTIONS.md`). It runs no local code, installs no packages, and sends nothing anywhere except
 the agent's own calls to PeekRank's server, after you sign in. Tools that fetch fresh data are paid from your PeekRank
 balance, and the skills tell the agent to say the cost and ask you before running one.
 

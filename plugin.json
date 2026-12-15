@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "peekrank",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "SEO and AI visibility for your agent: Google rankings and what moved, keyword research, competitor gaps, site audits, and whether ChatGPT, Gemini and Perplexity name your brand.",
   "author": {
     "name": "PeekRank",

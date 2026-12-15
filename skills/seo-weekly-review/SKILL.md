@@ -8,7 +8,8 @@ description: Review how a site's Google rankings moved with PeekRank, why they m
 This review uses only free PeekRank tools: they read data PeekRank already stored and cost nothing.
 
 1. Call `get_seo_snapshot` to see every project at a glance. If the workspace is empty or the user has just connected,
-   call `get_started` instead and follow what it says.
+   call `get_started` instead, tell the user which setup steps are missing and what each one costs, and let the user
+   choose what to do.
 2. Pick the project the user means (`find` turns a name or a domain into its id) and call `whats_changed` for the last
    7 days, or the period the user names.
 3. For the two or three biggest gains and losses, call `diagnose_keyword`. It tells when the move happened, whether a
