@@ -1,7 +1,7 @@
 {
   "name": "peekrank",
   "displayName": "PeekRank",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "SEO and AI visibility in Claude: connects PeekRank's remote server and adds skills for weekly ranking reviews, keyword research, competitor gaps and AI visibility checks.",
   "author": {
     "name": "PeekRank",
@@ -20,7 +20,6 @@
     "ai-visibility",
     "geo"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.peekrank.io/ai/connect/",
   "supportUrl": "https://github.com/peekrank/peekrank-mcp/issues",
   "privacyPolicyUrl": "https://peekrank.io/privacy/",
