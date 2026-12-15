@@ -9,7 +9,7 @@ brand. It answers from your own [PeekRank](https://peekrank.io) data, and can ru
 - **Remote server:** `https://app.peekrank.io/mcp` (streamable HTTP)
 - **Sign-in:** OAuth 2.1 with your PeekRank account. No API key to copy; you pick the workspace and what the agent may
   do (read only, or also run billed tools), and you can disconnect any time.
-- **51 tools:** projects and rankings, keyword research, domain overview, backlinks and gaps, site audits, AI visibility
+- **52 tools:** projects and rankings, keyword research, domain overview, backlinks and gaps, site audits, AI visibility
   (prompt tracking, share of voice, AI sources, AI Overviews), reports and workspace settings.
   Full list: [docs.peekrank.io/reference/mcp-tools](https://docs.peekrank.io/reference/mcp-tools/)
 - **Official MCP Registry:** `io.peekrank/peekrank`
