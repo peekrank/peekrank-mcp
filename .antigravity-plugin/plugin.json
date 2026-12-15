@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "peekrank",
   "displayName": "PeekRank",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "SEO and AI visibility in Antigravity: rankings and what moved, keyword research, competitor gaps, site audits, and whether AI assistants name your brand.",
-  "logo": "icon.png",
+  "logo": ".claude-plugin/icon.png",
   "suggestedPrompts": [
     "How did my Google rankings move this week, and why?",
     "Find low-difficulty keyword ideas for my site in Spain",
